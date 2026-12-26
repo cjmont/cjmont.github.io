@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>cjmont: librerías de código abierto de criptografía postcuántica</title>
+<meta name="description" content="Librerías de seguridad de código abierto de cjmont. pqc-vault: cifrado y firmas postcuánticos híbridos para Node.js, Python, Java y Rust, con guías en español e inglés.">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+<link rel="canonical" href="https://cjmont.github.io/es/">
+<link rel="alternate" hreflang="en" href="https://cjmont.github.io/">
+<link rel="alternate" hreflang="es" href="https://cjmont.github.io/es/">
+<link rel="alternate" hreflang="x-default" href="https://cjmont.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="cjmont: librerías de código abierto de criptografía postcuántica">
+<meta property="og:description" content="Librerías de seguridad de código abierto de cjmont. pqc-vault: cifrado y firmas postcuánticos híbridos para Node.js, Python, Java y Rust, con guías en español e inglés.">
+<meta property="og:url" content="https://cjmont.github.io/es/">
+<meta property="og:image" content="https://cjmont.github.io/pqc-vault/pqc-banner.jpg">
+<meta property="og:image:width" content="1600">
+<meta property="og:image:height" content="825">
+<meta property="og:image:alt" content="pqc-vault: criptografía postcuántica híbrida para Node.js, Python, Rust y Java">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://cjmont.github.io/pqc-vault/pqc-banner.jpg">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"cjmont","url":"https://cjmont.github.io/es/","inLanguage":"es","description":"Librerías de seguridad de código abierto de cjmont. pqc-vault: cifrado y firmas postcuánticos híbridos para Node.js, Python, Java y Rust, con guías en español e inglés.","author":{"@type":"Person","name":"cjmont","url":"https://github.com/cjmont"}}</script>
+<style>
+:root{color-scheme:light dark;--bg:#fbfcfc;--fg:#16202a;--muted:#55636f;--line:#d9e0e4;--soft:#eef3f4;--accent:#0b6b63;--code:#f1f5f6}
+@media (prefers-color-scheme:dark){:root{--bg:#0f1519;--fg:#e6edf0;--muted:#9aa9b3;--line:#27333b;--soft:#162026;--accent:#5fd0c2;--code:#141d22}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
+.wrap{max-width:52rem;margin:0 auto;padding:0 1.25rem}
+a{color:var(--accent);text-underline-offset:.15em}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:2px}
+header{border-bottom:1px solid var(--line);padding:1.25rem 0 1.75rem;background:var(--soft)}
+.top{display:flex;justify-content:space-between;gap:1rem;margin:0 0 1.5rem;font-size:.95rem}
+.top a.home{font-weight:650;text-decoration:none}
+h1{font-size:2.2rem;line-height:1.15;margin:0;letter-spacing:-.02em;text-wrap:balance}
+.tagline{font-size:1.2rem;margin:.6rem 0 0;max-width:40rem;text-wrap:pretty}
+h2{font-size:1.55rem;line-height:1.25;margin:2.2rem 0 .8rem;letter-spacing:-.01em}
+p,ul{margin:.8rem 0}
+ul{padding-left:1.3rem}
+li{margin:.35rem 0}
+code{font:0.9em/1.5 ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;background:var(--code);padding:.1em .3em;border-radius:4px}
+pre{background:var(--code);border:1px solid var(--line);border-radius:8px;padding:1rem;overflow-x:auto;margin:1rem 0}
+pre code{background:none;padding:0;font-size:.86rem;line-height:1.55}
+.banner{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:10px;margin:1rem 0}
+.links{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:.3rem 1.1rem}
+.guides{list-style:none;padding:0}
+.guides li{border:1px solid var(--line);border-radius:8px;padding:.8rem 1rem;margin:.6rem 0}
+.guides a{font-weight:650}
+.guides span{display:block;color:var(--muted);font-size:.95rem}
+footer{border-top:1px solid var(--line);margin-top:3rem;padding:1.5rem 0 3rem;color:var(--muted);font-size:.92rem}
+@media (max-width:40rem){body{font-size:16px}h1{font-size:1.75rem}}
+</style>
+</head>
+<body>
+<header>
+<div class="wrap">
+<p class="top"><a class="home" href="https://cjmont.github.io/es/">cjmont</a><a href="https://cjmont.github.io/" hreflang="en" lang="en">English</a></p>
+<h1>cjmont</h1>
+<p class="tagline">Librerías de código abierto para criptografía postcuántica y aplicaciones más seguras.</p>
+</div>
+</header>
+<main class="wrap">
+<section>
+<h2 id="pqc-vault">pqc-vault</h2>
+<img class="banner" src="/pqc-vault/pqc-banner.jpg" width="1600" height="825" alt="pqc-vault: criptografía postcuántica híbrida para Node.js, Python, Rust y Java">
+<p>Cifrado postcuántico híbrido (X25519 y ML-KEM-768) y firmas (Ed25519 y ML-DSA-65) para Node.js, Python, Java y Rust. Un atacante tiene que romper el algoritmo clásico y el postcuántico para leer los datos. Los cuatro paquetes escriben el mismo formato, así que un servicio en un lenguaje abre lo que selló un servicio en otro.</p>
+<h3>Instalación</h3>
+<pre><code>npm install pqc-vault      # Node.js
+pip install pqc-vault      # Python
+cargo add pqc-vault        # Rust
+io.github.cjmont:pqc-vault # Java 8 o superior, desde Maven Central</code></pre>
+<ul class="links">
+<li><a href="https://cjmont.github.io/pqc-vault/es/">Documentación</a></li>
+<li><a href="https://github.com/cjmont/pqc-vault">GitHub</a></li>
+<li><a href="https://www.npmjs.com/package/pqc-vault">npm</a></li>
+<li><a href="https://pypi.org/project/pqc-vault/">PyPI</a></li>
+<li><a href="https://crates.io/crates/pqc-vault">crates.io</a></li>
+<li><a href="https://central.sonatype.com/artifact/io.github.cjmont/pqc-vault">Maven Central</a></li>
+</ul>
+</section>
+<section>
+<h2 id="guides">Guías</h2>
+<p>Todos los ejemplos de estas páginas se ejecutan en las pruebas de la librería.</p>
+<ul class="guides">
+<li><a href="https://cjmont.github.io/pqc-vault/es/encriptacion-postcuantica/">Encriptación postcuántica: qué es y cómo empezar a usarla</a><span>La explicación sencilla y los primeros pasos.</span></li>
+<li><a href="https://cjmont.github.io/pqc-vault/es/computacion-cuantica-y-encriptacion/">Computación cuántica y encriptación</a><span>Qué puede romper una computadora cuántica y qué no.</span></li>
+<li><a href="https://cjmont.github.io/pqc-vault/es/encriptacion-cuantica-vs-postcuantica/">Encriptación cuántica vs. encriptación postcuántica</a><span>La diferencia, y cuál necesitas.</span></li>
+<li><a href="https://cjmont.github.io/pqc-vault/es/capturar-ahora-descifrar-despues/">Capturar ahora, descifrar después</a><span>Por qué los datos que envías hoy ya están en riesgo.</span></li>
+<li><a href="https://cjmont.github.io/pqc-vault/es/estandares-postcuanticos-nist/">Estándares postcuánticos del NIST</a><span>FIPS 203, FIPS 204 y FIPS 205 explicados.</span></li>
+<li><a href="https://cjmont.github.io/pqc-vault/es/encriptacion-postcuantica-nodejs/">Encriptación postcuántica en Node.js</a><span>Un tutorial paso a paso.</span></li>
+<li><a href="https://cjmont.github.io/pqc-vault/es/encriptacion-postcuantica-python/">Encriptación postcuántica en Python</a><span>Un tutorial paso a paso.</span></li>
+<li><a href="https://cjmont.github.io/pqc-vault/es/encriptacion-postcuantica-java/">Encriptación postcuántica en Java</a><span>Un tutorial paso a paso, para Java 8 o superior.</span></li>
+<li><a href="https://cjmont.github.io/pqc-vault/es/encriptacion-postcuantica-spring-boot/">Encriptación postcuántica en Spring Boot</a><span>Cifrar una columna JPA, con un proyecto de ejemplo con pruebas.</span></li>
+<li><a href="https://cjmont.github.io/pqc-vault/es/encriptacion-postcuantica-rust/">Encriptación postcuántica en Rust</a><span>Un tutorial paso a paso.</span></li>
+</ul>
+<p>Todas las guías están en la <a href="https://cjmont.github.io/pqc-vault/es/#guides">documentación de pqc-vault</a>.</p>
+</section>
+<section>
+<h2 id="projects">Otros proyectos</h2>
+<ul class="guides">
+<li><a href="https://github.com/cjmont/address-guard">address-guard</a><span>Validación de direcciones centrada en la seguridad para EVM, Solana y TRON, con un núcleo en Rust para Node.js y WebAssembly.</span></li>
+<li><a href="https://github.com/cjmont/llm-io-guard">llm-io-guard</a><span>Un control de seguridad de entradas y salidas para aplicaciones con LLM, sin conexión y dentro del proceso, con un núcleo en Rust para Node.js y WebAssembly.</span></li>
+</ul>
+</section>
+</main>
+<footer>
+<div class="wrap">
+<p>Código fuente en <a href="https://github.com/cjmont">github.com/cjmont</a>.</p>
+</div>
+</footer>
+</body>
+</html>

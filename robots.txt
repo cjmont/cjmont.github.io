@@ -1,0 +1,6 @@
+# Every crawler may read every page, the crawlers of AI assistants included.
+User-agent: *
+Allow: /
+
+Sitemap: https://cjmont.github.io/sitemap.xml
+Sitemap: https://cjmont.github.io/pqc-vault/sitemap.xml
