@@ -35,11 +35,11 @@ const pages = {
   en: {
     path: '', other: 'es/', otherLabel: 'Español', otherLang: 'es',
     title: 'cjmont: open source libraries for post-quantum cryptography',
-    description: 'Open source security libraries by cjmont. pqc-vault: hybrid post-quantum encryption and signatures for Node.js, Python, Java and Rust, with guides in English and Spanish.',
+    description: 'Open source libraries by cjmont. pqc-vault: hybrid post-quantum encryption and signatures for Node.js, the browser, Python, Java and Rust.',
     tagline: 'Open source libraries for post-quantum cryptography and safer applications.',
-    vaultIntro: 'Hybrid post-quantum encryption (X25519 and ML-KEM-768) and signatures (Ed25519 and ML-DSA-65) for Node.js, Python, Java and Rust. An attacker has to break the classical algorithm and the post-quantum one to read the data. The four packages write the same format, so a service in one language opens what a service in another sealed.',
+    vaultIntro: 'Hybrid post-quantum encryption (X25519 and ML-KEM-768) and signatures (Ed25519 and ML-DSA-65) for Node.js, the browser, Python, Java and Rust. An attacker has to break the classical algorithm and the post-quantum one to read the data. The four packages write the same format, so a service in one language opens what a service in another sealed.',
     bannerAlt: 'pqc-vault: hybrid post-quantum cryptography for Node.js, Python, Rust and Java',
-    install: 'Install',
+    install: 'Install', browserWord: 'the browser',
     javaLine: 'Java 8 or newer, from Maven Central',
     docs: ['Documentation', V], 
     guidesTitle: 'Guides', guidesIntro: 'Every example on these pages runs in the tests of the library.',
@@ -50,6 +50,10 @@ const pages = {
       ['Harvest now, decrypt later', 'harvest-now-decrypt-later/', 'Why data sent today is already at risk.'],
       ['NIST post-quantum standards', 'nist-post-quantum-standards/', 'FIPS 203, FIPS 204 and FIPS 205 explained.'],
       ['Post-quantum encryption in Node.js', 'post-quantum-encryption-nodejs/', 'A step-by-step tutorial.'],
+      ['Post-quantum encryption in the browser', 'post-quantum-encryption-browser/', 'The same library as WebAssembly, with or without a framework.'],
+      ['Post-quantum encryption in React', 'post-quantum-encryption-react/', 'Encrypt a form in a component, and keep the secret keys on the server.'],
+      ['Post-quantum encryption in Next.js', 'post-quantum-encryption-nextjs/', 'Which side seals and which side opens, with the App Router.'],
+      ['Post-quantum encryption in Angular', 'post-quantum-encryption-angular/', 'A service and a component, from a sample project with tests.'],
       ['Post-quantum encryption in Python', 'post-quantum-encryption-python/', 'A step-by-step tutorial.'],
       ['Post-quantum encryption in Java', 'post-quantum-encryption-java/', 'A step-by-step tutorial, for Java 8 or newer.'],
       ['Post-quantum encryption in Spring Boot', 'post-quantum-encryption-spring-boot/', 'Encrypt a JPA column, from a sample project with tests.'],
@@ -67,11 +71,11 @@ const pages = {
   es: {
     path: 'es/', other: '', otherLabel: 'English', otherLang: 'en',
     title: 'cjmont: librerías de código abierto de criptografía postcuántica',
-    description: 'Librerías de seguridad de código abierto de cjmont. pqc-vault: cifrado y firmas postcuánticos híbridos para Node.js, Python, Java y Rust, con guías en español e inglés.',
+    description: 'Librerías de código abierto de cjmont. pqc-vault: cifrado y firmas postcuánticos híbridos para Node.js, el navegador, Python, Java y Rust.',
     tagline: 'Librerías de código abierto para criptografía postcuántica y aplicaciones más seguras.',
-    vaultIntro: 'Cifrado postcuántico híbrido (X25519 y ML-KEM-768) y firmas (Ed25519 y ML-DSA-65) para Node.js, Python, Java y Rust. Un atacante tiene que romper el algoritmo clásico y el postcuántico para leer los datos. Los cuatro paquetes escriben el mismo formato, así que un servicio en un lenguaje abre lo que selló un servicio en otro.',
+    vaultIntro: 'Cifrado postcuántico híbrido (X25519 y ML-KEM-768) y firmas (Ed25519 y ML-DSA-65) para Node.js, el navegador, Python, Java y Rust. Un atacante tiene que romper el algoritmo clásico y el postcuántico para leer los datos. Los cuatro paquetes escriben el mismo formato, así que un servicio en un lenguaje abre lo que selló un servicio en otro.',
     bannerAlt: 'pqc-vault: criptografía postcuántica híbrida para Node.js, Python, Rust y Java',
-    install: 'Instalación',
+    install: 'Instalación', browserWord: 'el navegador',
     javaLine: 'Java 8 o superior, desde Maven Central',
     docs: ['Documentación', V + 'es/'],
     guidesTitle: 'Guías', guidesIntro: 'Todos los ejemplos de estas páginas se ejecutan en las pruebas de la librería.',
@@ -82,6 +86,10 @@ const pages = {
       ['Capturar ahora, descifrar después', 'es/capturar-ahora-descifrar-despues/', 'Por qué los datos que envías hoy ya están en riesgo.'],
       ['Estándares postcuánticos del NIST', 'es/estandares-postcuanticos-nist/', 'FIPS 203, FIPS 204 y FIPS 205 explicados.'],
       ['Encriptación postcuántica en Node.js', 'es/encriptacion-postcuantica-nodejs/', 'Un tutorial paso a paso.'],
+      ['Encriptación postcuántica en el navegador', 'es/encriptacion-postcuantica-navegador/', 'La misma librería como WebAssembly, con o sin framework.'],
+      ['Encriptación postcuántica en React', 'es/encriptacion-postcuantica-react/', 'Cifrar un formulario en un componente, con las claves secretas en el servidor.'],
+      ['Encriptación postcuántica en Next.js', 'es/encriptacion-postcuantica-nextjs/', 'Qué lado cifra y qué lado abre, con el App Router.'],
+      ['Encriptación postcuántica en Angular', 'es/encriptacion-postcuantica-angular/', 'Un servicio y un componente, con un proyecto de ejemplo con pruebas.'],
       ['Encriptación postcuántica en Python', 'es/encriptacion-postcuantica-python/', 'Un tutorial paso a paso.'],
       ['Encriptación postcuántica en Java', 'es/encriptacion-postcuantica-java/', 'Un tutorial paso a paso, para Java 8 o superior.'],
       ['Encriptación postcuántica en Spring Boot', 'es/encriptacion-postcuantica-spring-boot/', 'Cifrar una columna JPA, con un proyecto de ejemplo con pruebas.'],
@@ -144,7 +152,7 @@ ${css}
 <img class="banner" src="/pqc-vault/pqc-banner.jpg" width="1600" height="825" alt="${esc(p.bannerAlt)}">
 <p>${esc(p.vaultIntro)}</p>
 <h3>${p.install}</h3>
-<pre><code>npm install pqc-vault      # Node.js
+<pre><code>npm install pqc-vault      # Node.js, ${p.browserWord}
 pip install pqc-vault      # Python
 cargo add pqc-vault        # Rust
 io.github.cjmont:pqc-vault # ${p.javaLine}</code></pre>

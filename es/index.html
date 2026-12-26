@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>cjmont: librerías de código abierto de criptografía postcuántica</title>
-<meta name="description" content="Librerías de seguridad de código abierto de cjmont. pqc-vault: cifrado y firmas postcuánticos híbridos para Node.js, Python, Java y Rust, con guías en español e inglés.">
+<meta name="description" content="Librerías de código abierto de cjmont. pqc-vault: cifrado y firmas postcuánticos híbridos para Node.js, el navegador, Python, Java y Rust.">
 <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
 <link rel="canonical" href="https://cjmont.github.io/es/">
 <link rel="alternate" hreflang="en" href="https://cjmont.github.io/">
@@ -12,7 +12,7 @@
 <link rel="alternate" hreflang="x-default" href="https://cjmont.github.io/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="cjmont: librerías de código abierto de criptografía postcuántica">
-<meta property="og:description" content="Librerías de seguridad de código abierto de cjmont. pqc-vault: cifrado y firmas postcuánticos híbridos para Node.js, Python, Java y Rust, con guías en español e inglés.">
+<meta property="og:description" content="Librerías de código abierto de cjmont. pqc-vault: cifrado y firmas postcuánticos híbridos para Node.js, el navegador, Python, Java y Rust.">
 <meta property="og:url" content="https://cjmont.github.io/es/">
 <meta property="og:image" content="https://cjmont.github.io/pqc-vault/pqc-banner.jpg">
 <meta property="og:image:width" content="1600">
@@ -20,7 +20,7 @@
 <meta property="og:image:alt" content="pqc-vault: criptografía postcuántica híbrida para Node.js, Python, Rust y Java">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://cjmont.github.io/pqc-vault/pqc-banner.jpg">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"cjmont","url":"https://cjmont.github.io/es/","inLanguage":"es","description":"Librerías de seguridad de código abierto de cjmont. pqc-vault: cifrado y firmas postcuánticos híbridos para Node.js, Python, Java y Rust, con guías en español e inglés.","author":{"@type":"Person","name":"cjmont","url":"https://github.com/cjmont"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"cjmont","url":"https://cjmont.github.io/es/","inLanguage":"es","description":"Librerías de código abierto de cjmont. pqc-vault: cifrado y firmas postcuánticos híbridos para Node.js, el navegador, Python, Java y Rust.","author":{"@type":"Person","name":"cjmont","url":"https://github.com/cjmont"}}</script>
 <style>
 :root{color-scheme:light dark;--bg:#fbfcfc;--fg:#16202a;--muted:#55636f;--line:#d9e0e4;--soft:#eef3f4;--accent:#0b6b63;--code:#f1f5f6}
 @media (prefers-color-scheme:dark){:root{--bg:#0f1519;--fg:#e6edf0;--muted:#9aa9b3;--line:#27333b;--soft:#162026;--accent:#5fd0c2;--code:#141d22}}
@@ -64,9 +64,9 @@ footer{border-top:1px solid var(--line);margin-top:3rem;padding:1.5rem 0 3rem;co
 <section>
 <h2 id="pqc-vault">pqc-vault</h2>
 <img class="banner" src="/pqc-vault/pqc-banner.jpg" width="1600" height="825" alt="pqc-vault: criptografía postcuántica híbrida para Node.js, Python, Rust y Java">
-<p>Cifrado postcuántico híbrido (X25519 y ML-KEM-768) y firmas (Ed25519 y ML-DSA-65) para Node.js, Python, Java y Rust. Un atacante tiene que romper el algoritmo clásico y el postcuántico para leer los datos. Los cuatro paquetes escriben el mismo formato, así que un servicio en un lenguaje abre lo que selló un servicio en otro.</p>
+<p>Cifrado postcuántico híbrido (X25519 y ML-KEM-768) y firmas (Ed25519 y ML-DSA-65) para Node.js, el navegador, Python, Java y Rust. Un atacante tiene que romper el algoritmo clásico y el postcuántico para leer los datos. Los cuatro paquetes escriben el mismo formato, así que un servicio en un lenguaje abre lo que selló un servicio en otro.</p>
 <h3>Instalación</h3>
-<pre><code>npm install pqc-vault      # Node.js
+<pre><code>npm install pqc-vault      # Node.js, el navegador
 pip install pqc-vault      # Python
 cargo add pqc-vault        # Rust
 io.github.cjmont:pqc-vault # Java 8 o superior, desde Maven Central</code></pre>
@@ -89,6 +89,10 @@ io.github.cjmont:pqc-vault # Java 8 o superior, desde Maven Central</code></pre>
 <li><a href="https://cjmont.github.io/pqc-vault/es/capturar-ahora-descifrar-despues/">Capturar ahora, descifrar después</a><span>Por qué los datos que envías hoy ya están en riesgo.</span></li>
 <li><a href="https://cjmont.github.io/pqc-vault/es/estandares-postcuanticos-nist/">Estándares postcuánticos del NIST</a><span>FIPS 203, FIPS 204 y FIPS 205 explicados.</span></li>
 <li><a href="https://cjmont.github.io/pqc-vault/es/encriptacion-postcuantica-nodejs/">Encriptación postcuántica en Node.js</a><span>Un tutorial paso a paso.</span></li>
+<li><a href="https://cjmont.github.io/pqc-vault/es/encriptacion-postcuantica-navegador/">Encriptación postcuántica en el navegador</a><span>La misma librería como WebAssembly, con o sin framework.</span></li>
+<li><a href="https://cjmont.github.io/pqc-vault/es/encriptacion-postcuantica-react/">Encriptación postcuántica en React</a><span>Cifrar un formulario en un componente, con las claves secretas en el servidor.</span></li>
+<li><a href="https://cjmont.github.io/pqc-vault/es/encriptacion-postcuantica-nextjs/">Encriptación postcuántica en Next.js</a><span>Qué lado cifra y qué lado abre, con el App Router.</span></li>
+<li><a href="https://cjmont.github.io/pqc-vault/es/encriptacion-postcuantica-angular/">Encriptación postcuántica en Angular</a><span>Un servicio y un componente, con un proyecto de ejemplo con pruebas.</span></li>
 <li><a href="https://cjmont.github.io/pqc-vault/es/encriptacion-postcuantica-python/">Encriptación postcuántica en Python</a><span>Un tutorial paso a paso.</span></li>
 <li><a href="https://cjmont.github.io/pqc-vault/es/encriptacion-postcuantica-java/">Encriptación postcuántica en Java</a><span>Un tutorial paso a paso, para Java 8 o superior.</span></li>
 <li><a href="https://cjmont.github.io/pqc-vault/es/encriptacion-postcuantica-spring-boot/">Encriptación postcuántica en Spring Boot</a><span>Cifrar una columna JPA, con un proyecto de ejemplo con pruebas.</span></li>

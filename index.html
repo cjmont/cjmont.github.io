@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>cjmont: open source libraries for post-quantum cryptography</title>
-<meta name="description" content="Open source security libraries by cjmont. pqc-vault: hybrid post-quantum encryption and signatures for Node.js, Python, Java and Rust, with guides in English and Spanish.">
+<meta name="description" content="Open source libraries by cjmont. pqc-vault: hybrid post-quantum encryption and signatures for Node.js, the browser, Python, Java and Rust.">
 <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
 <link rel="canonical" href="https://cjmont.github.io/">
 <link rel="alternate" hreflang="en" href="https://cjmont.github.io/">
@@ -12,7 +12,7 @@
 <link rel="alternate" hreflang="x-default" href="https://cjmont.github.io/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="cjmont: open source libraries for post-quantum cryptography">
-<meta property="og:description" content="Open source security libraries by cjmont. pqc-vault: hybrid post-quantum encryption and signatures for Node.js, Python, Java and Rust, with guides in English and Spanish.">
+<meta property="og:description" content="Open source libraries by cjmont. pqc-vault: hybrid post-quantum encryption and signatures for Node.js, the browser, Python, Java and Rust.">
 <meta property="og:url" content="https://cjmont.github.io/">
 <meta property="og:image" content="https://cjmont.github.io/pqc-vault/pqc-banner.jpg">
 <meta property="og:image:width" content="1600">
@@ -20,7 +20,7 @@
 <meta property="og:image:alt" content="pqc-vault: hybrid post-quantum cryptography for Node.js, Python, Rust and Java">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://cjmont.github.io/pqc-vault/pqc-banner.jpg">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"cjmont","url":"https://cjmont.github.io/","inLanguage":"en","description":"Open source security libraries by cjmont. pqc-vault: hybrid post-quantum encryption and signatures for Node.js, Python, Java and Rust, with guides in English and Spanish.","author":{"@type":"Person","name":"cjmont","url":"https://github.com/cjmont"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"cjmont","url":"https://cjmont.github.io/","inLanguage":"en","description":"Open source libraries by cjmont. pqc-vault: hybrid post-quantum encryption and signatures for Node.js, the browser, Python, Java and Rust.","author":{"@type":"Person","name":"cjmont","url":"https://github.com/cjmont"}}</script>
 <style>
 :root{color-scheme:light dark;--bg:#fbfcfc;--fg:#16202a;--muted:#55636f;--line:#d9e0e4;--soft:#eef3f4;--accent:#0b6b63;--code:#f1f5f6}
 @media (prefers-color-scheme:dark){:root{--bg:#0f1519;--fg:#e6edf0;--muted:#9aa9b3;--line:#27333b;--soft:#162026;--accent:#5fd0c2;--code:#141d22}}
@@ -64,9 +64,9 @@ footer{border-top:1px solid var(--line);margin-top:3rem;padding:1.5rem 0 3rem;co
 <section>
 <h2 id="pqc-vault">pqc-vault</h2>
 <img class="banner" src="/pqc-vault/pqc-banner.jpg" width="1600" height="825" alt="pqc-vault: hybrid post-quantum cryptography for Node.js, Python, Rust and Java">
-<p>Hybrid post-quantum encryption (X25519 and ML-KEM-768) and signatures (Ed25519 and ML-DSA-65) for Node.js, Python, Java and Rust. An attacker has to break the classical algorithm and the post-quantum one to read the data. The four packages write the same format, so a service in one language opens what a service in another sealed.</p>
+<p>Hybrid post-quantum encryption (X25519 and ML-KEM-768) and signatures (Ed25519 and ML-DSA-65) for Node.js, the browser, Python, Java and Rust. An attacker has to break the classical algorithm and the post-quantum one to read the data. The four packages write the same format, so a service in one language opens what a service in another sealed.</p>
 <h3>Install</h3>
-<pre><code>npm install pqc-vault      # Node.js
+<pre><code>npm install pqc-vault      # Node.js, the browser
 pip install pqc-vault      # Python
 cargo add pqc-vault        # Rust
 io.github.cjmont:pqc-vault # Java 8 or newer, from Maven Central</code></pre>
@@ -89,6 +89,10 @@ io.github.cjmont:pqc-vault # Java 8 or newer, from Maven Central</code></pre>
 <li><a href="https://cjmont.github.io/pqc-vault/harvest-now-decrypt-later/">Harvest now, decrypt later</a><span>Why data sent today is already at risk.</span></li>
 <li><a href="https://cjmont.github.io/pqc-vault/nist-post-quantum-standards/">NIST post-quantum standards</a><span>FIPS 203, FIPS 204 and FIPS 205 explained.</span></li>
 <li><a href="https://cjmont.github.io/pqc-vault/post-quantum-encryption-nodejs/">Post-quantum encryption in Node.js</a><span>A step-by-step tutorial.</span></li>
+<li><a href="https://cjmont.github.io/pqc-vault/post-quantum-encryption-browser/">Post-quantum encryption in the browser</a><span>The same library as WebAssembly, with or without a framework.</span></li>
+<li><a href="https://cjmont.github.io/pqc-vault/post-quantum-encryption-react/">Post-quantum encryption in React</a><span>Encrypt a form in a component, and keep the secret keys on the server.</span></li>
+<li><a href="https://cjmont.github.io/pqc-vault/post-quantum-encryption-nextjs/">Post-quantum encryption in Next.js</a><span>Which side seals and which side opens, with the App Router.</span></li>
+<li><a href="https://cjmont.github.io/pqc-vault/post-quantum-encryption-angular/">Post-quantum encryption in Angular</a><span>A service and a component, from a sample project with tests.</span></li>
 <li><a href="https://cjmont.github.io/pqc-vault/post-quantum-encryption-python/">Post-quantum encryption in Python</a><span>A step-by-step tutorial.</span></li>
 <li><a href="https://cjmont.github.io/pqc-vault/post-quantum-encryption-java/">Post-quantum encryption in Java</a><span>A step-by-step tutorial, for Java 8 or newer.</span></li>
 <li><a href="https://cjmont.github.io/pqc-vault/post-quantum-encryption-spring-boot/">Post-quantum encryption in Spring Boot</a><span>Encrypt a JPA column, from a sample project with tests.</span></li>
